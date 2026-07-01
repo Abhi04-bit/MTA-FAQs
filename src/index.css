@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #FF6B35;
+  --color-brand-primary-hover: #e65620;
+  --color-brand-secondary: #48D1A5;
+  --color-brand-purple-dark: #cc4513;
+  
+  --color-bg-light: #F8F9FB;
+  --color-bg-white: #ffffff;
+  --color-border-subtle: #eaeaea;
+  --color-text-main: #332f3b;
+  --color-text-muted: #6b6375;
+  --color-text-header: #08060d;
+
+  --shadow-premium: 0 10px 30px -10px rgba(255, 107, 53, 0.08), 0 1px 3px rgba(0, 0, 0, 0.02);
+  --shadow-premium-hover: 0 20px 40px -15px rgba(255, 107, 53, 0.15), 0 1px 3px rgba(0, 0, 0, 0.04);
+  
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Switzer', system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bg-light);
+    color: var(--color-text-main);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  
+  ::selection {
+    background-color: rgba(255, 107, 53, 0.15);
+    color: #FF6B35;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+  border: 2px solid var(--color-bg-light);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Categories sidebar scrollbar with gradient and glass look */
+.categories-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.categories-scrollbar::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.03);
+  border-radius: 9999px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(4px);
+}
+.categories-scrollbar::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--color-brand-primary) 0%, var(--color-brand-secondary) 100%);
+  border-radius: 9999px;
+}
+.categories-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--color-brand-primary-hover) 0%, var(--color-brand-secondary) 100%);
+}
+
+footer,
+footer * {
+  font-family: "Inter Display", "Inter Display Placeholder", sans-serif !important;
+}
+
